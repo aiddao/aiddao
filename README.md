@@ -29,6 +29,8 @@ I'm bilingual in **English and Vietnamese**, and I love applying creative tools 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=C%2B%2B&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
 **Tools & Design**
 
@@ -61,19 +63,6 @@ Customer service, team coordination, and inventory pattern recognition.
 
 - 🥇 **Certiport — Information Technology Specialist in Java** (May 2025)  
   *Java Fundamentals · OOP · Flow Control · Debugging*
-
-- 🏊 **Best in the West Championships 2024** — 3rd place 200m Freestyle (Individual & Relay)
-- 🏊 **Best in the West Championships 2023** — 2nd place 200m Freestyle Relay, 3rd place 200m Medley Relay
-- 📊 **FBLA Arizona Online Testing Tournament 2023** participant
-
----
-
-## 🌱 Activities & Leadership
-
-- 🏊 **Captain** — Mountain Ridge Varsity Swim Team *(led 50+ swimmers, boosted team morale, planned events)*
-- 📱 **Social Media Manager** — Mountain Ridge Physics Club *(grew Instagram engagement by 80%)*
-- 💼 **Member** — Future Business Leaders of America *(Coding, Cyber Security & Problem Solving events)*
-- 🏊 Competitive swimmer since 2017 (Grand Rapids Aquatics → Swim Neptune)
 
 ---
 
