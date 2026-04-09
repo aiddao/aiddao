@@ -6,6 +6,7 @@
 *Expected Graduation: May 2029*
 
 [![Email](https://img.shields.io/badge/Email-aidendao58%40gmail.com-blue?style=flat-square&logo=gmail)](mailto:aidendao58@gmail.com)
+[![Phone](https://img.shields.io/badge/Phone-%2B1%20555%20123%204567%25-blue)]
 [![GPA](https://img.shields.io/badge/GPA-4.0%2F4.0-brightgreen?style=flat-square)](https://asu.edu)
 
 </div>
