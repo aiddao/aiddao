@@ -14,7 +14,7 @@
 
 ## 🧑‍💻 About Me
 
-I'm a Computer Science student at Arizona State University with a passion for building software and solving complex problems. I bring a strong academic foundation (4.0 GPA through high school and university), hands-on tech support experience, and leadership skills forged as a Varsity Swim Team Captain.
+I'm a Computer Science student at Arizona State University with a passion for building software and solving complex problems. I bring a strong academic foundation (4.0 GPA through high school and university), hands-on tech support experience, and leadership skills.
 
 I'm bilingual in **English and Vietnamese**, and I love applying creative tools like Adobe Photoshop & Illustrator alongside my coding skills.
 
